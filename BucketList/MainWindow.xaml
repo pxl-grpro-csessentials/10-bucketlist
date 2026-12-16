@@ -14,9 +14,9 @@
             To Visit
         </Label>
         <TextBlock Name="nameTextBlock"
-            Margin="320 340 20 0">Name</TextBlock>
+            Margin="0,340,0,0" HorizontalAlignment="Center" VerticalAlignment="Top" Width="260">Name</TextBlock>
         <TextBlock Name="cityTextBlock" 
-            Margin="320 370 20 0">City</TextBlock>
+            Margin="0,370,0,0" HorizontalAlignment="Center" VerticalAlignment="Top" Width="260">City</TextBlock>
         <Label Margin="620 20 0 0"
                HorizontalAlignment="Left"
                VerticalAlignment="Top">
@@ -33,5 +33,7 @@
                >
             Rated places
         </Label>
+        <TextBlock x:Name="descriptionTextBlock" 
+            Margin="0,400,0,0" HorizontalAlignment="Center" VerticalAlignment="Top" Width="260" Height="74"><Run Text="Description"/></TextBlock>
     </Grid>
 </Window>
